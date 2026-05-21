@@ -1,0 +1,22 @@
+[
+  {
+    "utilizator": "test",
+    "parola": "test"
+  },
+  {
+    "utilizator": "benadryl",
+    "parola": "Geo151204!Rge",
+    "nume": "Pohrib",
+    "prenume": "George",
+    "email": "georgepohrib1234@gmail.com",
+    "telefon": "0765235368",
+    "sex": "masculin",
+    "masina_preferata": "BMW",
+    "culoare_preferata": "#15600b",
+    "data_nasterii": "2004-12-15",
+    "ora_nasterii": "22:45",
+    "varsta": "21",
+    "website": "",
+    "descriere": ""
+  }
+]

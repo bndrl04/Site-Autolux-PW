@@ -1,0 +1,30 @@
+<h2>Cumpărături</h2>
+
+<p>Adaugă produse în lista ta de cumpărături.</p>
+
+<div class="cumparaturi-form">
+    <label for="c-nume">Nume produs:</label>
+    <input type="text" id="c-nume" name="nume">
+
+    <label for="c-cantitate">Cantitate:</label>
+    <input type="text" id="c-cantitate" name="cantitate">
+
+    <label for="c-stocare">Stocare:</label>
+    <select id="c-stocare" name="stocare">
+        <option value="local">localStorage</option>
+        <option value="indexeddb">IndexedDB</option>
+    </select>
+
+    <button type="button" id="c-adauga">Adaugă</button>
+</div>
+
+<table class="cumparaturi-tabel">
+    <thead>
+        <tr>
+            <th>Nr.</th>
+            <th>Nume Produs</th>
+            <th>Cantitate</th>
+        </tr>
+    </thead>
+    <tbody id="c-lista"></tbody>
+</table>

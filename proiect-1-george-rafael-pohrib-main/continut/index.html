@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LuxAuto</title>
+    <link rel="stylesheet" href="css/stil.css">
+    <script>
+        function schimbaContinut(resursa, jsFisier, jsFunctie) {
+            var xhr = new XMLHttpRequest();
+            xhr.onreadystatechange = function () {
+                if (this.readyState == 4 && this.status == 200) {
+                    document.getElementById("continut").innerHTML = this.responseText;
+
+                    if (jsFisier) {
+                        var elementScript = document.createElement('script');
+                        elementScript.onload = function () {
+                            console.log("hello");
+                            if (jsFunctie) {
+                                window[jsFunctie]();
+                            }
+                        };
+                        elementScript.src = jsFisier;
+                        document.head.appendChild(elementScript);
+                    } else {
+                        if (jsFunctie) {
+                            window[jsFunctie]();
+                        }
+                    }
+                }
+            };
+            xhr.open("GET", resursa + ".html", true);
+            xhr.send();
+        }
+    </script>
+</head>
+<body onload="schimbaContinut('acasa')">
+
+    <header>
+        <h1>LuxAuto</h1>
+        <p><em>Pasiunea pentru mașini, la un click distanță</em></p>
+        <nav>
+            <a onclick="schimbaContinut('acasa')">Acasă</a>
+            <a onclick="schimbaContinut('despre')">Despre</a>
+            <a onclick="schimbaContinut('inregistreaza', 'js/inregistreaza.js', 'initInregistreaza')">Înregistrează</a>
+            <a onclick="schimbaContinut('video')">Video</a>
+            <a onclick="schimbaContinut('desen')">Desen</a>
+            <a onclick="schimbaContinut('invat', 'js/script.js', 'initPagina')">Învăț</a>
+            <a onclick="schimbaContinut('persoane', 'js/persoane.js', 'incarcaPersoane')">Persoane</a>
+            <a onclick="schimbaContinut('verifica', 'js/verifica.js', 'initVerifica')">Verifică</a>
+            <a onclick="schimbaContinut('cumparaturi', 'js/cumparaturi.js', 'initCumparaturi')">Cumpărături</a>
+        </nav>
+    </header>
+
+    <main id="continut"></main>
+
+</body>
+</html>

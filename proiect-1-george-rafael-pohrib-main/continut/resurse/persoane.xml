@@ -1,0 +1,64 @@
+﻿<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE persoane SYSTEM "persoane.dtd">
+<persoane>
+	<persoana id="1">
+		<nume>Pohrib</nume>
+		<prenume>George</prenume>
+		<varsta>21</varsta>
+		<adresa>
+			<strada>Alexandru Ipsilanti Voda</strada>
+			<numar>30A</numar>
+			<localitate>Iasi</localitate>
+			<judet>Iasi</judet>
+			<tara>Romania</tara>
+		</adresa>
+	</persoana>
+	<persoana id ="2">
+		<nume>Cioata</nume>
+		<prenume>Iulian</prenume>
+		<varsta>27</varsta>
+		<adresa>
+			<strada>Ion Creanga</strada>
+			<numar>27</numar>
+			<localitate>Iasi</localitate>
+			<judet>Iasi</judet>
+			<tara>Romania</tara>
+		</adresa>
+	</persoana>
+	<persoana id ="3">
+		<nume>Baldovin</nume>
+		<prenume>Jamie</prenume>
+		<varsta>20</varsta>
+		<adresa>
+			<strada>Hatmanu Nicoara</strada>
+			<numar>2</numar>
+			<localitate>Nicoresti</localitate>
+			<judet>Galati</judet>
+			<tara>Romania</tara>
+		</adresa>
+	</persoana>
+	<persoana id ="4">
+		<nume>Chetrone</nume>
+		<prenume>Denis</prenume>
+		<varsta>22</varsta>
+		<adresa>
+			<strada>Gheorghe Petrascu</strada>
+			<numar>4</numar>
+			<localitate>Tecuci</localitate>
+			<judet>Galati</judet>
+			<tara>Romania</tara>
+		</adresa>
+	</persoana>
+	<persoana id ="5">
+		<nume>Popescu</nume>
+		<prenume>Andrei</prenume>
+		<varsta>17</varsta>
+		<adresa>
+			<strada>Dragos Voda</strada>
+			<numar>19</numar>
+			<localitate>Tecuci</localitate>
+			<judet>Galati</judet>
+			<tara>Romania</tara>
+		</adresa>
+	</persoana>
+</persoane>

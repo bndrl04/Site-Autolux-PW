@@ -1,0 +1,81 @@
+<h2>Înregistrare utilizator</h2>
+
+<p>Completați formularul de mai jos pentru a vă crea un profil pe LuxAuto.</p>
+
+<form id="form-inregistreaza">
+
+    <fieldset>
+        <legend>Informații generale</legend>
+
+        <label for="username">Nume utilizator:</label>
+        <input type="text" id="username" name="username" required>
+
+        <label for="parola">Parola:</label>
+        <input type="password" id="parola" name="parola" required>
+
+        <label for="nume">Nume:</label>
+        <input type="text" id="nume" name="nume" required>
+
+        <label for="prenume">Prenume:</label>
+        <input type="text" id="prenume" name="prenume" required>
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" required>
+
+        <label for="telefon">Telefon:</label>
+        <input type="tel" id="telefon" name="telefon">
+    </fieldset>
+
+    <fieldset>
+        <legend>Informații personale</legend>
+
+        <label for="sex">Sexul:</label>
+        <select id="sex" name="sex">
+            <option value="">-- Selectați --</option>
+            <option value="masculin">Masculin</option>
+            <option value="feminin">Feminin</option>
+            <option value="altul">Prefer să nu spun</option>
+        </select>
+
+        <label for="masina_preferata">Marca preferată de mașini:</label>
+        <input type="text" id="masina_preferata" name="masina_preferata"
+               list="marci_masini" placeholder="Scrieți sau alegeți...">
+        <datalist id="marci_masini">
+            <option value="Ferrari">
+            <option value="Lamborghini">
+            <option value="Porsche">
+            <option value="McLaren">
+            <option value="Bugatti">
+            <option value="Aston Martin">
+            <option value="BMW">
+            <option value="Mercedes-Benz">
+            <option value="Audi">
+            <option value="Jaguar">
+        </datalist>
+
+        <label for="culoare_preferata">Culoarea preferată a mașinii:</label>
+        <input type="color" id="culoare_preferata" name="culoare_preferata" value="#ff0000">
+
+        <label for="data_nasterii">Data nașterii:</label>
+        <input type="date" id="data_nasterii" name="data_nasterii">
+
+        <label for="ora_nasterii">Ora nașterii:</label>
+        <input type="time" id="ora_nasterii" name="ora_nasterii">
+
+        <label for="varsta">Vârsta: <span id="varsta_val">18</span> ani</label>
+        <input type="range" id="varsta" name="varsta" min="16" max="100" value="18"
+               oninput="document.getElementById('varsta_val').textContent = this.value">
+
+        <label for="website">Adresa paginii personale:</label>
+        <input type="url" id="website" name="website" placeholder="https://exemplu.com">
+
+        <label for="descriere">Descriere:</label>
+        <textarea id="descriere" name="descriere" rows="5"
+                  placeholder="Spuneți-ne câteva cuvinte despre pasiunea dumneavoastră pentru mașini..."></textarea>
+    </fieldset>
+
+    <button type="submit" id="btn-inregistreaza">Înregistrează</button>
+
+    <div id="mesaj-inregistrare" style="margin-top:1rem; font-weight:bold;"></div>
+
+</form>

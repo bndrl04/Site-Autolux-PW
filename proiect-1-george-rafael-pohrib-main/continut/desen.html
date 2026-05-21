@@ -1,0 +1,49 @@
+<h2>Desen SVG - Mașină sport</h2>
+<p>Mai jos este o ilustrație SVG a unei mașini sport, creată cu forme geometrice simple și gradienți.</p>
+
+<svg width="700" height="350" xmlns="http://www.w3.org/2000/svg"
+     style="max-width:100%; border-radius:6px; border:1px solid rgba(192,57,43,0.3);">
+
+    <defs>
+        <linearGradient id="gradCer" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#87CEEB" />
+            <stop offset="100%" stop-color="#ffffff" />
+        </linearGradient>
+
+        <linearGradient id="gradMasina" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#ff4444" />
+            <stop offset="100%" stop-color="#990000" />
+        </linearGradient>
+
+        <radialGradient id="gradRoata" cx="50%" cy="50%" r="50%">
+            <stop offset="0%" stop-color="#666666" />
+            <stop offset="100%" stop-color="#111111" />
+        </radialGradient>
+    </defs>
+
+    <rect x="0" y="0" width="700" height="350" fill="url(#gradCer)" />
+    <rect x="0" y="270" width="700" height="80" fill="#444444" />
+    <rect x="100" y="210" width="480" height="70" rx="12" fill="url(#gradMasina)" />
+    <polygon points="180,210 220,150 430,140 530,210" fill="url(#gradMasina)" />
+    <polygon points="230,205 255,160 415,150 500,205" fill="#aaddff" opacity="0.7" />
+    <circle cx="210" cy="275" r="45" fill="url(#gradRoata)" />
+    <circle cx="210" cy="275" r="20" fill="#aaaaaa" />
+    <circle cx="490" cy="275" r="45" fill="url(#gradRoata)" />
+    <circle cx="490" cy="275" r="20" fill="#aaaaaa" />
+    <ellipse cx="578" cy="240" rx="22" ry="12" fill="#ffffcc" stroke="#ffaa00" stroke-width="2" />
+    <line x1="110" y1="250" x2="575" y2="250" stroke="#ffcccc" stroke-width="3" />
+    <text x="350" y="330" font-family="Arial, sans-serif" font-size="20"
+          font-weight="bold" fill="white" text-anchor="middle">LuxAuto</text>
+
+</svg>
+
+<h3>Forme geometrice utilizate:</h3>
+<ul>
+    <li><strong>rect</strong> - fundal, șosea, caroserie inferioară</li>
+    <li><strong>polygon</strong> - caroserie superioară, geam</li>
+    <li><strong>circle</strong> - roți</li>
+    <li><strong>ellipse</strong> - far față</li>
+    <li><strong>line</strong> - linie decorativă laterală</li>
+    <li><strong>text</strong> - denumirea site-ului</li>
+    <li><strong>linearGradient / radialGradient</strong> - gradienți pentru cer, caroserie și roți</li>
+</ul>

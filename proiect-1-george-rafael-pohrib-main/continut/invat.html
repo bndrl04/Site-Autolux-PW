@@ -1,0 +1,172 @@
+<div class="invat-layout">
+
+    <aside>
+        <h3>Cuprins</h3>
+        <ul>
+            <li><a href="#sectiunea1">Informații sistem</a></li>
+            <li><a href="#sectiunea2">Canvas desen</a></li>
+            <li><a href="#sectiunea3">Tabel dinamic</a></li>
+        </ul>
+    </aside>
+
+    <div class="invat-sectiuni">
+
+        <section id="sectiunea1">
+            <h2>Informații despre sistem și browser</h2>
+
+            <div class="info-grid">
+
+                <div class="info-card">
+                    <span class="info-label">Ora curentă</span>
+                    <span class="info-val" id="ceas">--:--:--</span>
+                </div>
+
+                <div class="info-card">
+                    <span class="info-label">Data curentă</span>
+                    <span class="info-val" id="data-curenta">se încarcă...</span>
+                </div>
+
+                <div class="info-card info-card--wide">
+                    <span class="info-label">Adresa URL</span>
+                    <span class="info-val" id="adresa-url">se încarcă...</span>
+                </div>
+
+                <div class="info-card info-card--wide">
+                    <span class="info-label">Locație (hostname / cale)</span>
+                    <span class="info-val" id="locatie">se încarcă...</span>
+                </div>
+
+                <div class="info-card">
+                    <span class="info-label">Numele browser-ului</span>
+                    <span class="info-val" id="browser-nume">se încarcă...</span>
+                </div>
+
+                <div class="info-card">
+                    <span class="info-label">Versiunea browser-ului</span>
+                    <span class="info-val" id="browser-versiune">se încarcă...</span>
+                </div>
+
+                <div class="info-card info-card--wide">
+                    <span class="info-label">Sistem de operare</span>
+                    <span class="info-val" id="sistem-operare">se încarcă...</span>
+                </div>
+
+            </div>
+        </section>
+
+        <section id="sectiunea2">
+            <h2>Canvas – Desen geometric</h2>
+
+            <p>Desenați dreptunghiuri pe canvas prin două click-uri: primul click stabilește primul colț, al doilea click finalizează dreptunghiul.</p>
+
+            <div class="canvas-controale">
+
+                <div class="canvas-optiune">
+                    <label for="culoare-contur">Culoare contur:</label>
+                    <input type="color" id="culoare-contur" value="#c0392b">
+                </div>
+
+                <div class="canvas-optiune">
+                    <label for="culoare-umplere">Culoare umplere:</label>
+                    <input type="color" id="culoare-umplere" value="#1a1a1a">
+                </div>
+
+                <button type="button" id="btn-sterge-canvas" onclick="stergeCanvas()">Șterge canvas</button>
+
+            </div>
+
+            <div class="canvas-status" id="canvas-status">Click pe canvas pentru a plasa primul colț al dreptunghiului.</div>
+
+            <canvas id="canvasDesen" width="700" height="400"
+                    onclick="handleCanvasClick(event)">
+                Browser-ul dvs. nu suportă elementul canvas.
+            </canvas>
+
+        </section>
+
+        <section id="sectiunea3">
+            <h2>Tabel dinamic</h2>
+
+            <p>
+                Tabelul de mai jos conține date despre mașinile de top ale momentului.
+                Puteți insera o linie nouă sau o coloană nouă la o poziție specificată,
+                cu o culoare de fundal la alegere.
+            </p>
+
+            <div class="tabel-controale">
+
+                <div class="tabel-optiune">
+                    <label for="tabel-pozitie">Poziție (index, începe de la 0):</label>
+                    <input type="number" id="tabel-pozitie" value="1" min="0">
+                </div>
+
+                <div class="tabel-optiune">
+                    <label for="tabel-culoare">Culoare fundal:</label>
+                    <input type="color" id="tabel-culoare" value="#3d1a1a">
+                </div>
+
+                <div class="tabel-butoane">
+                    <input type="button" id="btn-insereaza-linie"
+                           value="Inserează linie"
+                           onclick="insereazaLinie()">
+                    <input type="button" id="btn-insereaza-coloana"
+                           value="Inserează coloană"
+                           onclick="insereazaColoana()">
+                </div>
+
+            </div>
+
+            <div class="tabel-mesaj" id="tabel-mesaj"></div>
+
+            <div class="tabel-wrapper">
+                <table id="tabelMasini">
+                    <tr>
+                        <th>Mașină</th>
+                        <th>Motor</th>
+                        <th>Putere (CP)</th>
+                        <th>0–100 km/h</th>
+                        <th>Preț estimat</th>
+                    </tr>
+                    <tr>
+                        <td>Ferrari SF90 Stradale</td>
+                        <td>V8 hibrid</td>
+                        <td>1000</td>
+                        <td>2.5 s</td>
+                        <td>~500 000 €</td>
+                    </tr>
+                    <tr>
+                        <td>Lamborghini Revuelto</td>
+                        <td>V12 hibrid</td>
+                        <td>1015</td>
+                        <td>2.5 s</td>
+                        <td>~600 000 €</td>
+                    </tr>
+                    <tr>
+                        <td>Porsche 918 Spyder</td>
+                        <td>V8 hibrid</td>
+                        <td>887</td>
+                        <td>2.6 s</td>
+                        <td>~845 000 €</td>
+                    </tr>
+                    <tr>
+                        <td>Mercedes-Benz AMG One</td>
+                        <td>F1 hibrid</td>
+                        <td>1063</td>
+                        <td>2.9 s</td>
+                        <td>~2 700 000 €</td>
+                    </tr>
+                    <tr>
+                        <td>BMW XM Label</td>
+                        <td>V8 hibrid</td>
+                        <td>748</td>
+                        <td>3.8 s</td>
+                        <td>~230 000 €</td>
+                    </tr>
+                </table>
+            </div>
+
+        </section>
+
+    </div>
+
+</div>
